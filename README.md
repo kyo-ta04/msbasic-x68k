@@ -92,8 +92,10 @@ HAS060.X → HLK.X でアセンブル・リンクする。
   インタプリタ・コンパイラ・実行系の動作を確認済み
   （Rev.6 まで）
 - Rev.7 は Linux run68 でバナー表示・ASCIIART 実行・
-  BXCOMP 生成ユニットのバイト一致・RVM `-v` 表示を
-  確認済み。run68x / XM6 での Rev.7 確認は未実施
+  BXCOMP 生成ユニットのバイト一致・RVM `-v` 表示を、
+  XM6 TypeG でバナー表示・ASCIIART.BAS の LOAD/RUN を
+  確認済み。Windows run68x でもバナー表示・ASCIIART.BAS の
+  LOAD/RUN・READY. 復帰を確認済み（いずれも 2027-01-01）
 
 WebX68k で使う場合、同梱システムディスクは書き込みが
 保存されないため作業ドライブを別に用意すること。

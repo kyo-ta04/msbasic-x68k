@@ -84,8 +84,15 @@ entry / machine / banner / file の差し替え部品だけが
   生成 unit が asciiart.unit（329/682B）とバイト一致・
   RVM -v バナーと RVM UNIT 329/682B を確認（2027-01-01。
   エミュレータ確認であり実機確認ではない。Linux run68 では
-  コンパイル済み ASCIIART の絵柄行が落ちる既知現象あり）。
-  Windows run68x/XM6 確認は未実施
+  コンパイル済み ASCIIART の絵柄行が落ちる既知現象あり）
+- XM6 TypeG: Rev.7 バナー表示・129024 BYTES FREE・
+  ASCIIART.BAS の LOAD/RUN で絵柄表示を確認
+  （2027-01-01、Kyo スクリーンショット。エミュレータ
+  確認であり実機確認ではない）
+- Windows run68x: Rev.7 バナー表示・129024 BYTES FREE・
+  ASCIIART.BAS の LOAD/RUN で絵柄表示と READY. 復帰を確認
+  （2027-01-01、Kyo スクリーンショット。エミュレータ
+  確認であり実機確認ではない）
 
 ### 過去の確認（Rev.5 時点、2026-12-18）
 
