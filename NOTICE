@@ -1,0 +1,13 @@
+MS-BASIC for X68K is a derivative work based on Microsoft BASIC
+M6502 8K VER 1.1, which Microsoft published under the MIT License.
+The 68000 port and all extensions are by kyo-ta04.
+
+This software is not a Microsoft product and is not affiliated
+with or endorsed by Microsoft. "MS-BASIC" in the name refers to
+the Microsoft BASIC lineage of the original source. The banner
+line "COPYRIGHT 1977 BY MICROSOFT CO." in the interpreter is
+retained as an indication of origin.
+
+HAS060.X and HLK.X, used to build the binaries from source, are
+separate tools by their respective authors and are not included
+in this repository.
